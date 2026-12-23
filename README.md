@@ -1,6 +1,6 @@
 <a href="https://prerana-mb-portfolio.vercel.app/"><img src="banner.svg" width="100%" alt="Prerana M B: AI, full-stack and embedded systems"></a>
 
-<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://linkedin.com/in/prerana-m-b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="mailto:mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
+<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://www.linkedin.com/in/prerana-m-b-45ba57337"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
 
 Computer Science undergraduate with a 9.9 CGPA and hands-on experience building intelligent software and embedded systems.
 
@@ -18,4 +18,4 @@ Computer Science undergraduate with a 9.9 CGPA and hands-on experience building 
 
 ET AI Hackathon 2.0 · Smart India Hackathon (qualified for the next round) · WIE Hackathon (final-round qualifiers) · Singularity 24-hour hackathon · Reverse Coding finalist · WRO Regionals
 
-<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://linkedin.com/in/prerana-m-b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="mailto:mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
+<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://www.linkedin.com/in/prerana-m-b-45ba57337"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
