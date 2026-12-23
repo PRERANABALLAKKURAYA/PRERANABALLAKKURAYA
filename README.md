@@ -1,18 +1,21 @@
-![Prerana M B: AI, full-stack and embedded systems](banner.svg)
+<a href="https://prerana-mb-portfolio.vercel.app/"><img src="banner.svg" width="100%" alt="Prerana M B: AI, full-stack and embedded systems"></a>
 
-I'm a third-year computer science student at SIT Tumkur. I build AI applications, full-stack tools and the occasional thing with lasers.
+<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://linkedin.com/in/prerana-m-b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="mailto:mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
 
-### Selected work
+Computer Science undergraduate with a 9.9 CGPA and hands-on experience building intelligent software and embedded systems.
 
-| Project | What it does | Built with |
-|---|---|---|
-| [BlueTwin AI](https://github.com/PRERANABALLAKKURAYA/BLUETWIN) | Digital twin prototype for marine biodiversity | React, PostGIS, XGBoost |
-| [RegIntel](https://github.com/PRERANABALLAKKURAYA/REGINTEL) | Brings pharma regulatory updates into one place | Next.js, FastAPI, RAG |
-| [AssetIQ](https://github.com/KanaVahini/AssetAI) (team of 4) | Answers questions from industrial documents. I focused on ingestion and frontend. | React, FastAPI, Neo4j |
-| Li-Fi link | Sends text between Arduinos over a laser | Arduino C++ |
-| [LabLend](https://github.com/PRERANABALLAKKURAYA/LabLend) | Lab equipment borrowing and inventory | MySQL, Flask |
-| [Krishi AI](https://github.com/PRERANABALLAKKURAYA/Krishi_AI) | Paddy disease risk heatmap demo | JavaScript, Plotly |
-| DTMF transport monitoring | Urban transportation monitoring, shown at WRO | DTMF, robotics |
-| [EcoNexus](https://github.com/PRERANABALLAKKURAYA/EcoNexus) | Data centre cooling decision support | Python, Streamlit |
+## Featured projects
 
-**Reach me:** [LinkedIn](https://linkedin.com/in/prerana-m-b) · [Email](mailto:mbprerana29@gmail.com)
+<table><tr><td width="50%" valign="top"><h3><a href="https://github.com/PRERANABALLAKKURAYA/BLUETWIN">BlueTwin AI</a></h3><p>Digital twin prototype for marine biodiversity and coral heat stress.</p><p><sub>React · FastAPI · PostGIS · XGBoost</sub></p><a href="https://github.com/PRERANABALLAKKURAYA/BLUETWIN">GitHub repo →</a></td><td width="50%" valign="top"><h3><a href="https://github.com/PRERANABALLAKKURAYA/REGINTEL">RegIntel</a></h3><p>Pharma regulatory updates in one place, with AI summaries and source links.</p><p><sub>Next.js · FastAPI · RAG</sub></p><a href="https://github.com/PRERANABALLAKKURAYA/REGINTEL">GitHub repo →</a></td></tr><tr><td width="50%" valign="top"><h3><a href="https://github.com/KanaVahini/AssetAI">AssetIQ</a></h3><p>Answers questions from industrial documents. Team of 4: I focused on ingestion and frontend.</p><p><sub>React · FastAPI · Neo4j · ChromaDB</sub></p><a href="https://github.com/KanaVahini/AssetAI">GitHub repo →</a></td><td width="50%" valign="top"><h3><a href="https://prerana-mb-portfolio.vercel.app/#work">Li-Fi Link</a></h3><p>Sends typed text between two Arduinos over a laser beam.</p><p><sub>Arduino · Laser · LDR · LCD</sub></p><a href="https://prerana-mb-portfolio.vercel.app/#work">See on portfolio →</a></td></tr><tr><td width="50%" valign="top"><h3><a href="https://github.com/PRERANABALLAKKURAYA/LabLend">LabLend</a></h3><p>Lab equipment borrowing and inventory, with rules enforced in the database.</p><p><sub>MySQL · Flask</sub></p><a href="https://github.com/PRERANABALLAKKURAYA/LabLend">GitHub repo →</a></td><td width="50%" valign="top"><h3><a href="https://prerana-mb-portfolio.vercel.app/#more">More builds</a></h3><p><a href="https://github.com/PRERANABALLAKKURAYA/Krishi_AI">Krishi AI</a> · <a href="https://github.com/PRERANABALLAKKURAYA/EcoNexus">EcoNexus</a> · DTMF transport monitor</p><p><sub>And more on GitHub</sub></p><a href="https://prerana-mb-portfolio.vercel.app/#more">See on portfolio →</a></td></tr></table>
+
+## Technical skills
+
+<img alt="C" src="https://img.shields.io/badge/C-1c1d1d?style=flat-square"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1c1d1d?style=flat-square"> <img alt="Java" src="https://img.shields.io/badge/Java-1c1d1d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-1c1d1d?style=flat-square"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1c1d1d?style=flat-square"> <img alt="React" src="https://img.shields.io/badge/React-1c1d1d?style=flat-square"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-1c1d1d?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1c1d1d?style=flat-square"> <img alt="RAG" src="https://img.shields.io/badge/RAG-1c1d1d?style=flat-square"> <img alt="LLMs" src="https://img.shields.io/badge/LLMs-1c1d1d?style=flat-square"> <img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-1c1d1d?style=flat-square"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1c1d1d?style=flat-square"> <img alt="MongoDB basics" src="https://img.shields.io/badge/MongoDB%20basics-1c1d1d?style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-1c1d1d?style=flat-square"> <img alt="Git" src="https://img.shields.io/badge/Git-1c1d1d?style=flat-square"> <img alt="Arduino" src="https://img.shields.io/badge/Arduino-1c1d1d?style=flat-square">
+
+**Core subjects:** Data Structures, Operating Systems, Java, DevOps, Computer Organization, Embedded Systems
+
+## Hackathons
+
+ET AI Hackathon 2.0 · Smart India Hackathon (qualified for the next round) · WIE Hackathon (final-round qualifiers) · Singularity 24-hour hackathon · Reverse Coding finalist · WRO Regionals
+
+<p align="center"><a href="https://prerana-mb-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/View%20my%20portfolio-c1121f?style=for-the-badge"></a> <a href="https://linkedin.com/in/prerana-m-b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge"></a> <a href="mailto:mbprerana29@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-111111?style=for-the-badge&logo=gmail&logoColor=white"></a></p>
